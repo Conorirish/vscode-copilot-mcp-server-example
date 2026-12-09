@@ -1,0 +1,12 @@
+{
+  "slug": "vscode-copilot-mcp-server-example",
+  "title": "How to Build an MCP Server for GitHub Copilot in VS Code",
+  "topics": [
+    "mcp",
+    "vscode",
+    "github-copilot",
+    "python",
+    "ai-agents"
+  ],
+  "description": "A local Python MCP server for VS Code Copilot with a fixture-only QA tool and a protocol smoke test."
+}
